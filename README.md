@@ -1,1 +1,3 @@
-# AV1_B2_T1_Midias_Digitais_Sua_Apresentacao_com_AutorIA_Equipe_06
+Prompts:https://docs.google.com/document/d/1D_r1cGCLHnbSQxeqt4gVoUg-QD-oRvG9NZ_U0n4FaQM/edit?tab=t.0
+Apresentação:https://gamma.app/docs/Formatura-e-Viagens-Extracurriculares-Criando-Memorias-Inesqueciv-8aagf2mb857r4j3?mode=doc
+Video:https://app.heygen.com/video-agent/7458f416-dcc1-4dcd-84f7-9ad09b0c0a5f
